@@ -1,5 +1,3 @@
-# Microsoft Foundry & Azure User Group
-
 Microsoft Foundry & Azure User Group is a community for builders, cloud engineers, AI practitioners, startup teams, and technology enthusiasts who want to learn, share, and grow with Microsoft technologies.
 
 We bring people together to explore Microsoft Foundry, Azure, cloud-native architecture, AI application development, observability, integrations, and practical implementation patterns through community-driven learning.
